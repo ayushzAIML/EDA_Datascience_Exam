@@ -1,0 +1,51 @@
+
+╔════════════════════════════════════════════════════════════════════════════╗
+║                    PLAY STORE EDA - FINAL REPORT                         ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+📊 DATA INTEGRATION SUCCESS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+✓ Merged 3 data sources successfully
+✓ Cleaned 4,028 apps
+✓ Data quality: 68.7% complete
+
+📱 APP DISTRIBUTION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+• Total apps analyzed: 4,028
+• Categories: 31
+• Apps with reviews: 34
+
+⭐ RATING STATISTICS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+• Mean: 4.12/5.0
+• Median: 4.20
+• Std Dev: 0.61
+• Highly-rated (≥4.5): 1,208 (30.0%)
+
+💬 SENTIMENT METRICS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+• Avg polarity: 0.1506
+• Avg subjectivity: 0.4926
+• Positive sentiment %: 65.7%
+
+📈 ENGAGEMENT METRICS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+• Avg reviews per app: 101,905
+• Avg installs per app: 0
+• Total installs: 0
+
+💰 PRICING ANALYSIS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+• Free apps: 3,718 (92.3%)
+• Paid apps: 310 (7.7%)
+• Avg paid price: $3.90
+
+🏆 TOP PERFORMERS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+• Top category: FAMILY
+• Highest avg rating category: ART_AND_DESIGN
+• Most downloaded app category: Most popular in GAMES and TOOLS
+
+═════════════════════════════════════════════════════════════════════════════
+Analysis Complete! ✓
+═════════════════════════════════════════════════════════════════════════════
